@@ -1,0 +1,9 @@
+
+/node_modules
+/gatling-benchmark/results
+/gatling-benchmark/target
+/gatling-benchmark/node_modules
+/gatling-benchmark/build
+results
+/__pycache__
+/locust-benchmark/__pycache__
